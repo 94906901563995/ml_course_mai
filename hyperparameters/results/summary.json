@@ -1,0 +1,17 @@
+{
+  "selected": "Grid Search",
+  "delta_cv": 0.015809908759320312,
+  "delta_test": -0.00805860805860803,
+  "best_params": {
+    "Grid Search": {
+      "model__max_depth": null,
+      "model__max_features": 0.7,
+      "model__min_samples_leaf": 2
+    },
+    "Random Search": {
+      "model__max_depth": 10,
+      "model__max_features": 0.6993107820837796,
+      "model__min_samples_leaf": 4
+    }
+  }
+}
